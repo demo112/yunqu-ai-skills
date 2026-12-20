@@ -5,7 +5,7 @@
 **专业级 Claude Skills · 面向中国开发者与营销人员**
 
 [![Skills](https://img.shields.io/badge/Skills-15-blue)]()
-[![License](https://img.shields.io/badge/License-MIT-green)]()
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Made in China](https://img.shields.io/badge/Made%20in-China-red)]()
 
 *生产可用的 AI 技能包，覆盖开发、安全、营销、效率四大领域*
@@ -115,7 +115,7 @@ cp SKILL.md ~/.claude/skills/
 
 ## 📄 License
 
-MIT License — 购买后可自由使用、修改、集成到商业项目。
+MIT + NO CLAUDE License ([MITNC-1.0](LICENSE)) — 除 Anthropic, PBC 及其关联方外，购买后可自由使用、修改、集成到商业项目。
 
 ---
 
